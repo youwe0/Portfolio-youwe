@@ -25,9 +25,9 @@ function Education() {
           <article
             key={`${entry.institution}-${entry.year}`}
             data-reveal
-            className="flex flex-col items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-8 text-center transition-colors hover:border-white/20 sm:p-10"
+            className="flex flex-col items-center gap-4 rounded-2xl border border-white/10 bg-white/3 p-8 text-center transition-colors hover:border-white/20 sm:p-10"
           >
-            <div className="grid size-14 place-items-center rounded-2xl border border-white/10 bg-gradient-to-br from-violet-500/25 to-transparent">
+            <div className="grid size-14 place-items-center rounded-2xl border border-white/10 bg-linear-to-br from-violet-500/25 to-transparent">
               <GraduationCap className="size-7 text-violet-300" aria-hidden />
             </div>
             <div className="space-y-1.5">
@@ -56,10 +56,10 @@ function Education() {
               <article
                 key={cert.name}
                 data-reveal
-                className="flex flex-col gap-5 rounded-2xl border border-white/10 bg-white/[0.03] p-8 transition-colors hover:border-white/20 sm:flex-row sm:items-center sm:justify-between sm:p-10"
+                className="flex flex-col gap-5 rounded-2xl border border-white/10 bg-white/3 p-8 transition-colors hover:border-white/20 sm:flex-row sm:items-center sm:justify-between sm:p-10"
               >
                 <div className="flex items-center gap-4">
-                  <div className="grid size-14 shrink-0 place-items-center rounded-2xl border border-white/10 bg-gradient-to-br from-amber-500/25 to-transparent">
+                  <div className="grid size-14 shrink-0 place-items-center rounded-2xl border border-white/10 bg-linear-to-br from-amber-500/25 to-transparent">
                     <Award className="size-7 text-amber-300" aria-hidden />
                   </div>
                   <div className="space-y-1">

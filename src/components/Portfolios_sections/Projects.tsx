@@ -27,7 +27,11 @@ function Projects() {
       className="relative h-svh overflow-hidden"
     >
       <div className="pointer-events-none absolute left-1/2 top-20 z-10 w-full max-w-6xl -translate-x-1/2 px-6 sm:left-16 sm:top-24 sm:w-auto sm:translate-x-0 sm:px-0">
-        <SectionHeading eyebrow="Work" title="Projects" count={projects.length} />
+        <SectionHeading
+          eyebrow="Work"
+          title="Projects"
+          count={projects.length}
+        />
       </div>
 
       <div
@@ -37,10 +41,10 @@ function Projects() {
         {projects.map((project, i) => (
           <article
             key={project.title}
-            className="group flex h-[62vh] w-[85vw] shrink-0 flex-col overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] shadow-2xl shadow-black/40 sm:w-[24vw]"
+            className="group flex h-[62vh] w-[85vw] shrink-0 flex-col overflow-hidden rounded-3xl border border-white/10 bg-white/4 shadow-2xl shadow-black/40 sm:w-[24vw]"
           >
             <div
-              className={`relative flex h-28 shrink-0 items-end justify-between bg-gradient-to-br ${gradients[i % gradients.length]} p-5`}
+              className={`relative flex h-28 shrink-0 items-end justify-between bg-linear-to-br ${gradients[i % gradients.length]} p-5`}
             >
               <span className="text-4xl font-black tracking-tight text-white/90">
                 {project.title.charAt(0)}
@@ -53,10 +57,16 @@ function Projects() {
               )}
             </div>
 
-            <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto p-5 sm:p-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-              <h3 className="text-base font-semibold leading-snug text-white">{project.title}</h3>
-              <p className="text-sm leading-relaxed text-zinc-400">{project.description}</p>
-              <p className="text-xs uppercase tracking-wider text-zinc-500">Role — {project.role}</p>
+            <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto p-5 sm:p-6 scrollbar-none [&::-webkit-scrollbar]:hidden">
+              <h3 className="text-base font-semibold leading-snug text-white">
+                {project.title}
+              </h3>
+              <p className="text-sm leading-relaxed text-zinc-400">
+                {project.description}
+              </p>
+              <p className="text-xs uppercase tracking-wider text-zinc-500">
+                Role — {project.role}
+              </p>
 
               <div className="mt-auto flex flex-wrap gap-1.5 pt-1">
                 {project.techStack.map((tech) => (

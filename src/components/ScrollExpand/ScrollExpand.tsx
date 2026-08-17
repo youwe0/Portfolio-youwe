@@ -81,7 +81,9 @@ const ScrollExpand: React.FC<ScrollExpandProps> = ({
   const overlayRef = useRef<HTMLDivElement | null>(null);
   const scrimRef = useRef<HTMLDivElement | null>(null);
   const hintRef = useRef<HTMLDivElement | null>(null);
-  const onRevealChangeRef = useRef<((isComplete: boolean) => void) | undefined>(undefined);
+  const onRevealChangeRef = useRef<((isComplete: boolean) => void) | undefined>(
+    undefined,
+  );
   const revealedRef = useRef(false);
 
   const propsRef = useRef<Required<Pick<ScrollExpandProps, ConfigKey>>>(

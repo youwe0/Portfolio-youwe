@@ -32,12 +32,14 @@ function Contact() {
         <a
           href={`mailto:${contact.email}`}
           data-reveal
-          className="group flex flex-1 flex-col justify-center gap-2 rounded-2xl border border-white/10 bg-white/[0.03] p-8 transition-colors hover:border-emerald-400/40 hover:bg-emerald-400/5"
+          className="group flex flex-1 flex-col justify-center gap-2 rounded-2xl border border-white/10 bg-white/3 p-8 transition-colors hover:border-emerald-400/40 hover:bg-emerald-400/5"
         >
-          <div className="grid size-12 place-items-center rounded-xl border border-white/10 bg-gradient-to-br from-emerald-500/25 to-transparent">
+          <div className="grid size-12 place-items-center rounded-xl border border-white/10 bg-linear-to-br from-emerald-500/25 to-transparent">
             <Mail className="size-6 text-emerald-300" aria-hidden />
           </div>
-          <p className="mt-2 text-sm uppercase tracking-widest text-zinc-500">Email</p>
+          <p className="mt-2 text-sm uppercase tracking-widest text-zinc-500">
+            Email
+          </p>
           <p className="break-all text-lg font-semibold text-white group-hover:text-emerald-200">
             {contact.email}
           </p>
@@ -53,14 +55,16 @@ function Contact() {
                 target="_blank"
                 rel="noreferrer"
                 data-reveal
-                className="group flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-5 transition-colors hover:border-violet-400/40 hover:bg-violet-400/5"
+                className="group flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/3 p-5 transition-colors hover:border-violet-400/40 hover:bg-violet-400/5"
               >
                 <span className="flex items-center gap-3">
                   <Icon
                     className="size-5 text-zinc-300 transition-colors group-hover:text-violet-300"
                     aria-hidden
                   />
-                  <span className="text-base font-semibold text-white">{social.platform}</span>
+                  <span className="text-base font-semibold text-white">
+                    {social.platform}
+                  </span>
                 </span>
                 <ArrowUpRight
                   className="size-4 text-zinc-500 transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-violet-300"

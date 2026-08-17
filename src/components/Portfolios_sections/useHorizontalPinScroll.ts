@@ -6,18 +6,17 @@ gsap.registerPlugin(ScrollTrigger);
 
 export type HorizontalDirection = "left" | "right";
 
-/**
- * Pins the section while the mouse wheel drives a horizontal move of the
- * track. Direction (GSAP-controlled):
- * - "left": track slides LEFT as you scroll (x: 0 → -distance) — the first
- *   card is shown first, reading order left-to-right
- * - "right": track slides RIGHT as you scroll (x: -distance → 0) — the LAST
- *   card is shown first, reading order right-to-left, ending on the first
- *
- * Two-phase timeline guarantees the section stays on screen until every card
- * is covered: phase 1 moves the track across all cards, phase 2 holds the
- * final card on screen for a short beat, and only then does the pin release.
- */
+
+//    Pins the section while the mouse wheel drives a horizontal move of the
+//    track. Direction (GSAP-controlled):
+//    - "left": track slides LEFT as you scroll (x: 0 → -distance) — the first
+//      card is shown first, reading order left-to-right
+//    - "right": track slides RIGHT as you scroll (x: -distance → 0) — the LAST
+//      card is shown first, reading order right-to-left, ending on the first
+//    Two-phase timeline guarantees the section stays on screen until every card
+//    is covered: phase 1 moves the track across all cards, phase 2 holds the
+//    final card on screen for a short beat, and only then does the pin release.
+ 
 export function useHorizontalPinScroll(
   sectionRef: RefObject<HTMLElement | null>,
   trackRef: RefObject<HTMLElement | null>,

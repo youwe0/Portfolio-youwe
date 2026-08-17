@@ -4,10 +4,9 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-/**
- * Scroll-based reveal for normal vertical sections: every `[data-reveal]`
- * element fades/slides up as the section enters the viewport.
- */
+// Scroll-based reveal for normal vertical sections: every `[data-reveal]`
+// element fades/slides up as the section enters the viewport.
+
 export function useSectionReveal(sectionRef: RefObject<HTMLElement | null>) {
   useLayoutEffect(() => {
     const section = sectionRef.current;

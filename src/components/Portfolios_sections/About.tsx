@@ -100,7 +100,10 @@ function About() {
               download
               className="group mt-1 inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-zinc-950 shadow-lg shadow-black/30 transition-all hover:scale-[1.04] hover:shadow-white/20 active:scale-95"
             >
-              <Download className="size-4 transition-transform group-hover:translate-y-0.5" aria-hidden />
+              <Download
+                className="size-4 transition-transform group-hover:translate-y-0.5"
+                aria-hidden
+              />
               View Resume
             </a>
           </div>

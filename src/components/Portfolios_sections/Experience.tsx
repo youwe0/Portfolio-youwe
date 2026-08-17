@@ -18,7 +18,11 @@ function Experience() {
       className="relative h-svh overflow-hidden"
     >
       <div className="pointer-events-none absolute left-1/2 top-20 z-10 w-full max-w-6xl -translate-x-1/2 px-6 sm:left-16 sm:top-24 sm:w-auto sm:translate-x-0 sm:px-0">
-        <SectionHeading eyebrow="Career" title="Experience" count={experience.length} />
+        <SectionHeading
+          eyebrow="Career"
+          title="Experience"
+          count={experience.length}
+        />
       </div>
 
       <div
@@ -28,14 +32,16 @@ function Experience() {
         {experience.map((job) => (
           <article
             key={job.company}
-            className="flex h-[60vh] w-[85vw] shrink-0 flex-col overflow-y-auto rounded-3xl border border-white/10 bg-white/[0.04] p-6 shadow-2xl shadow-black/40 sm:w-[70vw] sm:p-8 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+            className="flex h-[60vh] w-[85vw] shrink-0 flex-col overflow-y-auto rounded-3xl border border-white/10 bg-white/4 p-6 shadow-2xl shadow-black/40 sm:w-[70vw] sm:p-8 scrollbar-none [&::-webkit-scrollbar]:hidden"
           >
             <div className="flex items-center gap-3">
-              <div className="grid size-11 shrink-0 place-items-center rounded-xl border border-white/10 bg-gradient-to-br from-white/10 to-white/5">
+              <div className="grid size-11 shrink-0 place-items-center rounded-xl border border-white/10 bg-linear-to-br from-white/10 to-white/5">
                 <Building2 className="size-5 text-zinc-300" aria-hidden />
               </div>
               <div className="min-w-0">
-                <h3 className="truncate text-lg font-semibold text-white">{job.company}</h3>
+                <h3 className="truncate text-lg font-semibold text-white">
+                  {job.company}
+                </h3>
                 <p className="truncate text-sm text-zinc-400">{job.role}</p>
               </div>
             </div>
@@ -53,8 +59,14 @@ function Experience() {
 
             <ul className="mt-5 space-y-2">
               {job.description.map((line) => (
-                <li key={line} className="flex gap-2.5 text-sm leading-relaxed text-zinc-300">
-                  <Check className="mt-0.5 size-4 shrink-0 text-emerald-400" aria-hidden />
+                <li
+                  key={line}
+                  className="flex gap-2.5 text-sm leading-relaxed text-zinc-300"
+                >
+                  <Check
+                    className="mt-0.5 size-4 shrink-0 text-emerald-400"
+                    aria-hidden
+                  />
                   {line}
                 </li>
               ))}
