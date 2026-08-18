@@ -14,7 +14,7 @@ function Education() {
       ref={sectionRef}
       id="education"
       aria-label="Education and certifications"
-      className="mx-auto max-w-6xl px-6 py-24 sm:py-32"
+      className="mx-auto max-w-6xl px-2 py-24 sm:py-32"
     >
       <div data-reveal>
         <SectionHeading eyebrow="Learning" title="Education" count={education.length} />
