@@ -3,7 +3,7 @@ import About from "./components/Portfolios_sections/About";
 import Contact from "./components/Portfolios_sections/Contact";
 import Education from "./components/Portfolios_sections/Education";
 import Experience from "./components/Portfolios_sections/Experience";
-import GradualBlur from "./components/GradualBlur";
+import GradualBlur from "./components/UI_components/GradualBlur";
 import Projects from "./components/Portfolios_sections/Projects";
 import Skills from "./components/Portfolios_sections/Skills";
 

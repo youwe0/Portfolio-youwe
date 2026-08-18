@@ -1,7 +1,7 @@
 import { useMemo, useRef } from "react";
 import { skills } from "@/config";
 import type { SkillCategory } from "@/config";
-import LogoLoop from "../LogoLoop";
+import LogoLoop from "../UI_components/LogoLoop";
 import SectionHeading from "./SectionHeading";
 import { useSectionReveal } from "./useSectionReveal";
 

@@ -2,8 +2,8 @@ import { useState } from "react";
 import { Briefcase, Download, MapPin } from "lucide-react";
 import { about } from "@/config";
 import Navbar from "../Navbar";
-import ParticleText from "../ParticleText/ParticleText";
-import ScrollExpand from "../ScrollExpand/ScrollExpand";
+import ParticleText from "../UI_components/ParticleText/ParticleText";
+import ScrollExpand from "../UI_components/ScrollExpand/ScrollExpand";
 
 function About() {
   const [revealed, setRevealed] = useState(false);
