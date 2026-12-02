@@ -1,0 +1,95 @@
+{
+  "name": "YOUWE",
+  "role": "Creative Developer",
+  "pitch": "I build playful, fast and accessible things for the web.",
+  "email": "hello@example.com",
+  "linkedin": "https://www.linkedin.com/in/your-handle",
+  "github": "https://github.com/your-handle",
+  "resume": "/resume.pdf",
+  "about": "Replace this with a short paragraph about you: what you do, what you care about and what you are looking for next.",
+  "experience": [
+    {
+      "company": "Company One",
+      "title": "Senior Engineer",
+      "dates": "2023 - Present",
+      "impact": "Led a team of 5 and cut page load time by 40%."
+    },
+    {
+      "company": "Company Two",
+      "title": "Software Engineer",
+      "dates": "2020 - 2023",
+      "impact": "Shipped a design system used by 12 product teams."
+    },
+    {
+      "company": "Company Three",
+      "title": "Junior Developer",
+      "dates": "2018 - 2020",
+      "impact": "Built the first customer dashboard from scratch."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Project Alpha",
+      "description": "A short description of what it does and why it matters.",
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Postgres"
+      ],
+      "link": "https://example.com/alpha"
+    },
+    {
+      "name": "Project Beta",
+      "description": "Another short description with a concrete result.",
+      "tech": [
+        "React",
+        "Three.js"
+      ],
+      "link": "https://example.com/beta"
+    },
+    {
+      "name": "Project Gamma",
+      "description": "A third project, maybe open source.",
+      "tech": [
+        "Python",
+        "FastAPI"
+      ],
+      "link": "https://example.com/gamma"
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Three.js",
+    "Node.js",
+    "Python",
+    "PostgreSQL",
+    "Tailwind",
+    "Docker",
+    "AWS"
+  ],
+  "certificates": [
+    "AWS Certified Developer",
+    "Scrum Master"
+  ],
+  "mug": {
+    "emblem": "gear",
+    "color": "#c8613f"
+  },
+  "hobbies": [
+    {
+      "name": "BGMI",
+      "detail": "Reached Conqueror 4 times and been a top-100 player on the India server.",
+      "highlight": true
+    },
+    {
+      "name": "GTA",
+      "detail": "Open-world chaos is my favourite way to unwind."
+    },
+    {
+      "name": "Valorant",
+      "detail": "Tactical shooter for when I want to sharpen my aim and teamwork."
+    }
+  ]
+}

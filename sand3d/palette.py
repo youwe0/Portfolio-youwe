@@ -1,0 +1,12 @@
+"""One cohesive warm palette shared by every sand3d model (and mirrored in src/lib/palette.ts)."""
+CREAM = "#f1e3cc"
+PAPER = "#f7f0e2"
+WOOD = "#b07a4a"
+WOOD_DARK = "#6b4429"
+TERRA = "#c8613f"
+MUSTARD = "#e2a43a"
+SAGE = "#85a07c"
+TEAL = "#2f5d62"
+CHARCOAL = "#2a2522"
+BRASS = "#c9a15a"
+BOOKS = [TERRA, TEAL, MUSTARD, SAGE, WOOD_DARK, "#a14a3b", "#d98c5f", "#4f7a6b"]
